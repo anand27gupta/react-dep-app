@@ -3,7 +3,7 @@ import axios from 'axios';
 export default function App() {
   let [mydata, setData] = useState([]);
   useEffect(() => {
-    axios.get('  http://localhost:4030/products').then((res) => {
+    axios.get('https://react-dep-app-1-pgdl.onrender.com/products').then((res) => {
       // console.log(res.data);
       setData(res.data);
     })
